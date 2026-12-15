@@ -67,7 +67,7 @@
 
   <!-- Right Header: Total Count Pill -->
   <rect x="624" y="15" width="196" height="20" class="stat-badge-bg" />
-  <text x="722" y="29" text-anchor="middle" class="stat-badge-text">1142 in 2026  •  1157 All-Time</text>
+  <text x="722" y="29" text-anchor="middle" class="stat-badge-text">866 in 2026  •  881 All-Time</text>
 
   <!-- Month Labels -->
   <text x="55.0" y="52" class="month-text">Dec</text>
@@ -91,7 +91,6 @@
 
   <!-- Contribution Heatmap Grid -->
   <g id="heatmap-grid">
-  <rect x="55.0" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2025-12-15: 0 contributions</title></rect>
   <rect x="55.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2025-12-16: 0 contributions</title></rect>
   <rect x="55.0" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2025-12-17: 0 contributions</title></rect>
   <rect x="55.0" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2025-12-18: 0 contributions</title></rect>
@@ -319,7 +318,7 @@
   <rect x="487.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-07-28: 0 contributions</title></rect>
   <rect x="487.0" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-07-29: 0 contributions</title></rect>
   <rect x="487.0" y="116.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-07-30: 11 contributions</title></rect>
-  <rect x="487.0" y="129.5" width="10" height="10" rx="2" class="lvl-3"><title>2026-07-31: 25 contributions</title></rect>
+  <rect x="487.0" y="129.5" width="10" height="10" rx="2" class="lvl-4"><title>2026-07-31: 25 contributions</title></rect>
   <rect x="487.0" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-01: 0 contributions</title></rect>
   <rect x="500.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-02: 1 contribution</title></rect>
   <rect x="500.5" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-03: 0 contributions</title></rect>
@@ -333,34 +332,34 @@
   <rect x="514.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-11: 0 contributions</title></rect>
   <rect x="514.0" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-12: 0 contributions</title></rect>
   <rect x="514.0" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-13: 0 contributions</title></rect>
-  <rect x="514.0" y="129.5" width="10" height="10" rx="2" class="lvl-3"><title>2026-08-14: 21 contributions</title></rect>
-  <rect x="514.0" y="143.0" width="10" height="10" rx="2" class="lvl-3"><title>2026-08-15: 18 contributions</title></rect>
+  <rect x="514.0" y="129.5" width="10" height="10" rx="2" class="lvl-4"><title>2026-08-14: 27 contributions</title></rect>
+  <rect x="514.0" y="143.0" width="10" height="10" rx="2" class="lvl-3"><title>2026-08-15: 21 contributions</title></rect>
   <rect x="527.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-16: 1 contribution</title></rect>
-  <rect x="527.5" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-17: 1 contribution</title></rect>
-  <rect x="527.5" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-18: 0 contributions</title></rect>
+  <rect x="527.5" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-17: 2 contributions</title></rect>
+  <rect x="527.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-18: 1 contribution</title></rect>
   <rect x="527.5" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-19: 0 contributions</title></rect>
   <rect x="527.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-20: 4 contributions</title></rect>
   <rect x="527.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-21: 4 contributions</title></rect>
   <rect x="527.5" y="143.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-08-22: 14 contributions</title></rect>
-  <rect x="541.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-23: 4 contributions</title></rect>
+  <rect x="541.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-23: 6 contributions</title></rect>
   <rect x="541.0" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-08-24: 0 contributions</title></rect>
-  <rect x="541.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-25: 1 contribution</title></rect>
+  <rect x="541.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-25: 2 contributions</title></rect>
   <rect x="541.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-26: 1 contribution</title></rect>
   <rect x="541.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-27: 3 contributions</title></rect>
   <rect x="541.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-28: 2 contributions</title></rect>
   <rect x="541.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-29: 1 contribution</title></rect>
   <rect x="554.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-08-30: 1 contribution</title></rect>
   <rect x="554.5" y="75.5" width="10" height="10" rx="2" class="lvl-3"><title>2026-08-31: 23 contributions</title></rect>
-  <rect x="554.5" y="89.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-09-01: 9 contributions</title></rect>
+  <rect x="554.5" y="89.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-09-01: 10 contributions</title></rect>
   <rect x="554.5" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-02: 1 contribution</title></rect>
   <rect x="554.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-03: 1 contribution</title></rect>
   <rect x="554.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-04: 1 contribution</title></rect>
   <rect x="554.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-05: 8 contributions</title></rect>
   <rect x="568.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-06: 5 contributions</title></rect>
   <rect x="568.0" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-07: 2 contributions</title></rect>
-  <rect x="568.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-09-08: 0 contributions</title></rect>
+  <rect x="568.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-08: 1 contribution</title></rect>
   <rect x="568.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-09: 1 contribution</title></rect>
-  <rect x="568.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-10: 6 contributions</title></rect>
+  <rect x="568.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-10: 7 contributions</title></rect>
   <rect x="568.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-11: 2 contributions</title></rect>
   <rect x="568.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-12: 8 contributions</title></rect>
   <rect x="581.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-13: 3 contributions</title></rect>
@@ -369,12 +368,12 @@
   <rect x="581.5" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-16: 1 contribution</title></rect>
   <rect x="581.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-17: 7 contributions</title></rect>
   <rect x="581.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-18: 2 contributions</title></rect>
-  <rect x="581.5" y="143.0" width="10" height="10" rx="2" class="lvl-4"><title>2026-09-19: 47 contributions</title></rect>
-  <rect x="595.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-20: 1 contribution</title></rect>
-  <rect x="595.0" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-09-21: 0 contributions</title></rect>
+  <rect x="581.5" y="143.0" width="10" height="10" rx="2" class="lvl-4"><title>2026-09-19: 51 contributions</title></rect>
+  <rect x="595.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-20: 3 contributions</title></rect>
+  <rect x="595.0" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-21: 1 contribution</title></rect>
   <rect x="595.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-22: 1 contribution</title></rect>
-  <rect x="595.0" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-09-23: 0 contributions</title></rect>
-  <rect x="595.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-24: 4 contributions</title></rect>
+  <rect x="595.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-23: 1 contribution</title></rect>
+  <rect x="595.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-24: 5 contributions</title></rect>
   <rect x="595.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-25: 1 contribution</title></rect>
   <rect x="595.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-26: 3 contributions</title></rect>
   <rect x="608.5" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-09-27: 0 contributions</title></rect>
@@ -382,86 +381,87 @@
   <rect x="608.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-09-29: 1 contribution</title></rect>
   <rect x="608.5" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-09-30: 0 contributions</title></rect>
   <rect x="608.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-01: 1 contribution</title></rect>
-  <rect x="608.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-02: 4 contributions</title></rect>
-  <rect x="608.5" y="143.0" width="10" height="10" rx="2" class="lvl-4"><title>2026-10-03: 35 contributions</title></rect>
-  <rect x="622.0" y="62.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-10-04: 12 contributions</title></rect>
-  <rect x="622.0" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-05: 5 contributions</title></rect>
-  <rect x="622.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-06: 8 contributions</title></rect>
-  <rect x="622.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-07: 5 contributions</title></rect>
-  <rect x="622.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-08: 4 contributions</title></rect>
-  <rect x="622.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-09: 4 contributions</title></rect>
-  <rect x="622.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-10: 4 contributions</title></rect>
-  <rect x="635.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-11: 5 contributions</title></rect>
-  <rect x="635.5" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-12: 3 contributions</title></rect>
-  <rect x="635.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-13: 5 contributions</title></rect>
-  <rect x="635.5" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-14: 4 contributions</title></rect>
-  <rect x="635.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-15: 4 contributions</title></rect>
-  <rect x="635.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-16: 4 contributions</title></rect>
-  <rect x="635.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-17: 4 contributions</title></rect>
-  <rect x="649.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-18: 4 contributions</title></rect>
-  <rect x="649.0" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-19: 4 contributions</title></rect>
-  <rect x="649.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-20: 4 contributions</title></rect>
-  <rect x="649.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-21: 6 contributions</title></rect>
-  <rect x="649.0" y="116.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-10-22: 10 contributions</title></rect>
-  <rect x="649.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-23: 6 contributions</title></rect>
-  <rect x="649.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-24: 4 contributions</title></rect>
-  <rect x="662.5" y="62.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-10-25: 15 contributions</title></rect>
-  <rect x="662.5" y="75.5" width="10" height="10" rx="2" class="lvl-2"><title>2026-10-26: 12 contributions</title></rect>
-  <rect x="662.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-27: 4 contributions</title></rect>
-  <rect x="662.5" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-28: 4 contributions</title></rect>
-  <rect x="662.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-29: 4 contributions</title></rect>
-  <rect x="662.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-30: 4 contributions</title></rect>
-  <rect x="662.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-31: 4 contributions</title></rect>
-  <rect x="676.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-01: 4 contributions</title></rect>
-  <rect x="676.0" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-02: 5 contributions</title></rect>
-  <rect x="676.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-03: 5 contributions</title></rect>
-  <rect x="676.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-04: 4 contributions</title></rect>
-  <rect x="676.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-05: 8 contributions</title></rect>
-  <rect x="676.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-06: 5 contributions</title></rect>
-  <rect x="676.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-07: 8 contributions</title></rect>
-  <rect x="689.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-08: 4 contributions</title></rect>
-  <rect x="689.5" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-09: 3 contributions</title></rect>
-  <rect x="689.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-10: 5 contributions</title></rect>
-  <rect x="689.5" y="102.5" width="10" height="10" rx="2" class="lvl-2"><title>2026-11-11: 12 contributions</title></rect>
-  <rect x="689.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-12: 5 contributions</title></rect>
-  <rect x="689.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-13: 5 contributions</title></rect>
-  <rect x="689.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-14: 4 contributions</title></rect>
-  <rect x="703.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-15: 7 contributions</title></rect>
-  <rect x="703.0" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-16: 3 contributions</title></rect>
-  <rect x="703.0" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-17: 4 contributions</title></rect>
-  <rect x="703.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-18: 5 contributions</title></rect>
-  <rect x="703.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-19: 4 contributions</title></rect>
-  <rect x="703.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-20: 4 contributions</title></rect>
-  <rect x="703.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-21: 5 contributions</title></rect>
-  <rect x="716.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-22: 4 contributions</title></rect>
-  <rect x="716.5" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-23: 3 contributions</title></rect>
-  <rect x="716.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-24: 3 contributions</title></rect>
-  <rect x="716.5" y="102.5" width="10" height="10" rx="2" class="lvl-3"><title>2026-11-25: 18 contributions</title></rect>
-  <rect x="716.5" y="116.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-11-26: 15 contributions</title></rect>
-  <rect x="716.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-27: 4 contributions</title></rect>
-  <rect x="716.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-28: 5 contributions</title></rect>
-  <rect x="730.0" y="62.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-11-29: 15 contributions</title></rect>
-  <rect x="730.0" y="75.5" width="10" height="10" rx="2" class="lvl-4"><title>2026-11-30: 60 contributions</title></rect>
-  <rect x="730.0" y="89.0" width="10" height="10" rx="2" class="lvl-4"><title>2026-12-01: 155 contributions</title></rect>
-  <rect x="730.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-02: 8 contributions</title></rect>
-  <rect x="730.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-03: 2 contributions</title></rect>
-  <rect x="730.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-04: 2 contributions</title></rect>
-  <rect x="730.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-05: 4 contributions</title></rect>
-  <rect x="743.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-06: 4 contributions</title></rect>
-  <rect x="743.5" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-07: 3 contributions</title></rect>
-  <rect x="743.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-08: 6 contributions</title></rect>
-  <rect x="743.5" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-09: 6 contributions</title></rect>
-  <rect x="743.5" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-10: 2 contributions</title></rect>
-  <rect x="743.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-11: 2 contributions</title></rect>
-  <rect x="743.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-12: 4 contributions</title></rect>
-  <rect x="757.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-13: 2 contributions</title></rect>
+  <rect x="608.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-02: 1 contribution</title></rect>
+  <rect x="608.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-03: 2 contributions</title></rect>
+  <rect x="622.0" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-04: 0 contributions</title></rect>
+  <rect x="622.0" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-05: 0 contributions</title></rect>
+  <rect x="622.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-06: 0 contributions</title></rect>
+  <rect x="622.0" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-07: 0 contributions</title></rect>
+  <rect x="622.0" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-08: 0 contributions</title></rect>
+  <rect x="622.0" y="129.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-09: 0 contributions</title></rect>
+  <rect x="622.0" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-10: 0 contributions</title></rect>
+  <rect x="635.5" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-11: 1 contribution</title></rect>
+  <rect x="635.5" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-12: 0 contributions</title></rect>
+  <rect x="635.5" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-13: 0 contributions</title></rect>
+  <rect x="635.5" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-14: 0 contributions</title></rect>
+  <rect x="635.5" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-15: 0 contributions</title></rect>
+  <rect x="635.5" y="129.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-16: 0 contributions</title></rect>
+  <rect x="635.5" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-17: 0 contributions</title></rect>
+  <rect x="649.0" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-18: 0 contributions</title></rect>
+  <rect x="649.0" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-19: 0 contributions</title></rect>
+  <rect x="649.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-20: 0 contributions</title></rect>
+  <rect x="649.0" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-21: 0 contributions</title></rect>
+  <rect x="649.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-22: 6 contributions</title></rect>
+  <rect x="649.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-10-23: 2 contributions</title></rect>
+  <rect x="649.0" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-24: 0 contributions</title></rect>
+  <rect x="662.5" y="62.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-10-25: 11 contributions</title></rect>
+  <rect x="662.5" y="75.5" width="10" height="10" rx="2" class="lvl-2"><title>2026-10-26: 9 contributions</title></rect>
+  <rect x="662.5" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-27: 0 contributions</title></rect>
+  <rect x="662.5" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-28: 0 contributions</title></rect>
+  <rect x="662.5" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-29: 0 contributions</title></rect>
+  <rect x="662.5" y="129.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-30: 0 contributions</title></rect>
+  <rect x="662.5" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-10-31: 0 contributions</title></rect>
+  <rect x="676.0" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-01: 0 contributions</title></rect>
+  <rect x="676.0" y="75.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-02: 2 contributions</title></rect>
+  <rect x="676.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-03: 0 contributions</title></rect>
+  <rect x="676.0" y="102.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-04: 0 contributions</title></rect>
+  <rect x="676.0" y="116.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-05: 4 contributions</title></rect>
+  <rect x="676.0" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-06: 1 contribution</title></rect>
+  <rect x="676.0" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-07: 4 contributions</title></rect>
+  <rect x="689.5" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-08: 0 contributions</title></rect>
+  <rect x="689.5" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-09: 0 contributions</title></rect>
+  <rect x="689.5" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-10: 0 contributions</title></rect>
+  <rect x="689.5" y="102.5" width="10" height="10" rx="2" class="lvl-2"><title>2026-11-11: 9 contributions</title></rect>
+  <rect x="689.5" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-12: 0 contributions</title></rect>
+  <rect x="689.5" y="129.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-13: 1 contribution</title></rect>
+  <rect x="689.5" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-14: 0 contributions</title></rect>
+  <rect x="703.0" y="62.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-15: 3 contributions</title></rect>
+  <rect x="703.0" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-16: 0 contributions</title></rect>
+  <rect x="703.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-17: 0 contributions</title></rect>
+  <rect x="703.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-11-18: 1 contribution</title></rect>
+  <rect x="703.0" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-19: 0 contributions</title></rect>
+  <rect x="703.0" y="129.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-20: 0 contributions</title></rect>
+  <rect x="703.0" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-21: 0 contributions</title></rect>
+  <rect x="716.5" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-22: 0 contributions</title></rect>
+  <rect x="716.5" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-23: 0 contributions</title></rect>
+  <rect x="716.5" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-24: 0 contributions</title></rect>
+  <rect x="716.5" y="102.5" width="10" height="10" rx="2" class="lvl-3"><title>2026-11-25: 23 contributions</title></rect>
+  <rect x="716.5" y="116.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-11-26: 11 contributions</title></rect>
+  <rect x="716.5" y="129.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-27: 0 contributions</title></rect>
+  <rect x="716.5" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-11-28: 0 contributions</title></rect>
+  <rect x="730.0" y="62.0" width="10" height="10" rx="2" class="lvl-2"><title>2026-11-29: 12 contributions</title></rect>
+  <rect x="730.0" y="75.5" width="10" height="10" rx="2" class="lvl-4"><title>2026-11-30: 57 contributions</title></rect>
+  <rect x="730.0" y="89.0" width="10" height="10" rx="2" class="lvl-4"><title>2026-12-01: 154 contributions</title></rect>
+  <rect x="730.0" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-02: 6 contributions</title></rect>
+  <rect x="730.0" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-03: 0 contributions</title></rect>
+  <rect x="730.0" y="129.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-04: 0 contributions</title></rect>
+  <rect x="730.0" y="143.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-05: 0 contributions</title></rect>
+  <rect x="743.5" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-06: 0 contributions</title></rect>
+  <rect x="743.5" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-07: 0 contributions</title></rect>
+  <rect x="743.5" y="89.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-08: 3 contributions</title></rect>
+  <rect x="743.5" y="102.5" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-09: 4 contributions</title></rect>
+  <rect x="743.5" y="116.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-10: 0 contributions</title></rect>
+  <rect x="743.5" y="129.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-11: 0 contributions</title></rect>
+  <rect x="743.5" y="143.0" width="10" height="10" rx="2" class="lvl-1"><title>2026-12-12: 2 contributions</title></rect>
+  <rect x="757.0" y="62.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-13: 0 contributions</title></rect>
   <rect x="757.0" y="75.5" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-14: 0 contributions</title></rect>
+  <rect x="757.0" y="89.0" width="10" height="10" rx="2" class="lvl-0"><title>2026-12-15: 0 contributions</title></rect>
   </g>
 
   <!-- Last Updated at Bottom Left -->
   <g transform="translate(22, 166)">
     <circle cx="3" cy="5" r="2.5" class="legend-text" />
-    <text x="11" y="8.5" class="legend-text">Updated: 14 Dec 2026, 09:05 AM IST</text>
+    <text x="11" y="8.5" class="legend-text">Updated: 15 Dec 2026, 07:53 AM IST</text>
   </g>
 
   <!-- Legend at Bottom Right -->
